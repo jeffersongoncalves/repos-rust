@@ -1,0 +1,32 @@
+{
+  "version": "0.0.0",
+  "description": "Multi-host bulk git repository manager: clone, pull, list open issues and audit hundreds of repos on GitHub, GitLab and Bitbucket from your terminal.",
+  "homepage": "https://github.com/jeffersongoncalves/repos-rust",
+  "license": "MIT",
+  "notes": "Installs as `repos`. Run `composer global remove jeffersongoncalves/repos-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jeffersongoncalves/repos-rust/releases/download/0.0.0/repos-rust-0.0.0-x86_64-pc-windows-msvc.zip",
+      "hash": ""
+    },
+    "arm64": {
+      "url": "https://github.com/jeffersongoncalves/repos-rust/releases/download/0.0.0/repos-rust-0.0.0-aarch64-pc-windows-msvc.zip",
+      "hash": ""
+    }
+  },
+  "bin": "repos.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/repos-rust/releases/download/$version/repos-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/repos-rust/releases/download/$version/repos-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
