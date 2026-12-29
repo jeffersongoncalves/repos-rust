@@ -895,6 +895,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-repos-rust"
+version = "0.1.2"
+dependencies = [
+ "base64",
+ "clap",
+ "mockito",
+ "regex-lite",
+ "rpassword",
+ "self-replace",
+ "self_update",
+ "serde",
+ "serde_json",
+ "terminal_size",
+ "ureq",
+ "windows-sys 0.101.0",
+ "yaml-rust2",
+]
+
+[[package]]
 name = "jni"
 version = "0.22.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1357,25 +1376,6 @@ name = "regex-syntax"
 version = "0.8.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
-
-[[package]]
-name = "repos-rust"
-version = "0.1.1"
-dependencies = [
- "base64",
- "clap",
- "mockito",
- "regex-lite",
- "rpassword",
- "self-replace",
- "self_update",
- "serde",
- "serde_json",
- "terminal_size",
- "ureq",
- "windows-sys 0.101.0",
- "yaml-rust2",
-]
 
 [[package]]
 name = "reqwest"
